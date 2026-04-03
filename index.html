@@ -3,60 +3,74 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Soporte Apps · Krokland</title>
-  <meta name="description" content="Soporte oficial de apps de Krokland: CarFolder Drive y FolderPlayer." />
+  <title>The Player · Soporte oficial</title>
+  <meta name="description" content="Soporte oficial de The Player: contacto, guía de uso iPhone/Watch y política de privacidad." />
   <style>
     :root{--bg:#0b1020;--card:#121a2e;--text:#e8eefc;--muted:#a9b6d3;--acc:#66d9ff}
-    *{box-sizing:border-box} body{margin:0;font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,#0b1020,#0f1a33);color:var(--text)}
-    .wrap{max-width:860px;margin:0 auto;padding:28px 18px 60px}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:-apple-system,system-ui,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,#0b1020,#0f1a33);color:var(--text)}
+    .wrap{max-width:920px;margin:0 auto;padding:28px 18px 60px}
     .card{background:var(--card);border:1px solid #243356;border-radius:14px;padding:18px;margin:14px 0}
-    h1,h2,h3{margin:.2em 0 .5em} p,li{line-height:1.5;color:var(--text)}
-    .muted{color:var(--muted)} a{color:var(--acc);text-decoration:none} a:hover{text-decoration:underline}
-    .apps{display:grid;grid-template-columns:1fr;gap:10px}
-    .app{padding:12px;border:1px solid #2a3a62;border-radius:10px;background:#0f162b}
-    @media (min-width:760px){.apps{grid-template-columns:1fr 1fr}}
+    h1,h2,h3{margin:.2em 0 .5em}
+    p,li{line-height:1.55}
+    .muted{color:var(--muted)}
+    a{color:var(--acc);text-decoration:none}
+    a:hover{text-decoration:underline}
+    ul{margin-top:8px}
+    code{background:#0f162b;padding:2px 6px;border-radius:6px;border:1px solid #2a3a62}
   </style>
 </head>
 <body>
   <main class="wrap">
-    <h1>Soporte de Apps · Krokland</h1>
-    <p class="muted">Página temporal de soporte oficial.</p>
+    <h1>The Player · Soporte oficial</h1>
+    <p class="muted">Reproductor por carpetas para iPhone y Apple Watch.</p>
 
     <section class="card">
       <h2>Contacto</h2>
-      <p>Para soporte técnico, errores o consultas:</p>
+      <p>Para soporte técnico, incidencias o consultas:</p>
       <p><a href="mailto:fcalderon@krokland.com">fcalderon@krokland.com</a></p>
     </section>
 
     <section class="card">
-      <h2>Apps</h2>
-      <div class="apps">
-        <article class="app">
-          <h3>CarFolder Drive</h3>
-          <p>Reproductor por carpetas optimizado para uso en coche.</p>
-        </article>
-        <article class="app">
-          <h3>FolderPlayer</h3>
-          <p>Reproductor de audio basado en navegación real por carpetas.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="card">
-      <h2>FAQ rápida</h2>
+      <h2>Instrucciones rápidas (iPhone)</h2>
       <ul>
-        <li><strong>No reproduce una carpeta:</strong> vuelve a añadir la carpeta desde el selector.</li>
-        <li><strong>No aparece audio:</strong> verifica que los archivos sean formatos compatibles (mp3, m4a, wav, etc.).</li>
-        <li><strong>Problema de interfaz:</strong> indica modelo de iPhone, versión iOS y captura.</li>
+        <li>Añade carpetas desde el selector de archivos.</li>
+        <li>Marca carpetas favoritas para acceso rápido en portada.</li>
+        <li>La portada muestra todas las favoritas (con desplazamiento vertical).</li>
+        <li>Si abres la app sin carpeta activa, se selecciona automáticamente la primera favorita.</li>
+        <li>Play/Pause, Siguiente y Anterior funcionan tanto en modo táctil como clásico.</li>
+      </ul>
+
+      <h3>Zona táctil y modo clásico</h3>
+      <ul>
+        <li><strong>Zona táctil activa:</strong> 1 toque play/pause, swipe derecha siguiente, swipe izquierda anterior, 2 toques siguiente carpeta.</li>
+        <li><strong>Pulsación larga:</strong> bloquea/desbloquea zona táctil.</li>
+        <li><strong>Zona táctil bloqueada:</strong> aparece reproductor clásico con botones (anterior, play/pause, siguiente, carpeta+).</li>
       </ul>
     </section>
 
     <section class="card">
-      <h2>Privacidad</h2>
-      <p>Puedes consultar la política aquí: <a href="privacy.html">Política de Privacidad</a>.</p>
+      <h2>Instrucciones Apple Watch</h2>
+      <ul>
+        <li>Recibe carpetas desde iPhone y reproduce audio local en el reloj.</li>
+        <li>Controles disponibles: play/pause, anterior/siguiente y volumen.</li>
+        <li>La transferencia muestra estados: recibiendo, pausa, retomada, completada.</li>
+        <li>Si una transferencia se corta, al reenviar se mandan solo los archivos faltantes.</li>
+        <li>Puedes añadir la complicación/widget para abrir The Player más rápido desde la esfera.</li>
+      </ul>
     </section>
 
-    <p class="muted">© Krokland</p>
+    <section class="card">
+      <h2>Formatos de audio recomendados</h2>
+      <p>Para mayor compatibilidad, usa: <code>mp3</code>, <code>m4a</code>, <code>aac</code>, <code>wav</code>, <code>aif</code>, <code>aiff</code> y <code>caf</code>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Política de privacidad</h2>
+      <p>Consulta la política aquí: <a href="privacy.html">Política de Privacidad</a>.</p>
+    </section>
+
+    <p class="muted">© 2026 Krokland</p>
   </main>
 </body>
 </html>
